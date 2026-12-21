@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vitória Country Club</title>
+<meta name="description" content="Clube social, esportivo e familiar em Vitória, ES. Ingresso por indicação de membros.">
+<meta name="theme-color" content="#174d32">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vitoriacountry.com.br/">
+<meta property="og:title" content="Vitória Country Club">
+<meta property="og:description" content="Aqui se joga, vive bem. Clube social, esportivo e familiar em Vitória, ES.">
+<meta property="og:image" content="https://vitoriacountry.com.br/assets/compartilhar.png">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{
+  --verde:#174d32; --verde-fundo:#1f332c; --verde-vivo:#008060; --verde-claro:#6bb383;
+  --off:#faf8f2; --cinza:#e6e0da; --tinta:#1f332c; --suave:#5d6a63; --erro:#a23b2a;
+  --f-titulo:"Jost", "Futura", "Century Gothic", sans-serif;
+  --f-texto:"Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--off);color:var(--tinta);font-family:var(--f-texto);font-size:16px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+
+/* Abertura */
+.abertura{background:var(--verde);color:var(--off);padding:72px 24px 80px;text-align:center;position:relative;overflow:hidden}
+.abertura::before,.abertura::after{content:"";position:absolute;left:0;right:0;height:1px;background:rgba(250,248,242,.22)}
+.abertura::before{top:28px}.abertura::after{bottom:28px}
+.abertura .logo{width:200px;margin:0 auto 48px}
+.abertura h1{font-family:var(--f-titulo);font-weight:400;font-size:clamp(34px,7vw,56px);line-height:1.08;margin:0 0 18px;letter-spacing:-.01em}
+.abertura p{max-width:30rem;margin:0 auto;font-size:17px;color:rgba(250,248,242,.86)}
+.abertura .ir{display:inline-block;margin-top:34px;padding:14px 26px;border:1px solid rgba(250,248,242,.6);border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.02em}
+.abertura .ir:hover{background:rgba(250,248,242,.08)}
+
+/* Manifesto */
+.manifesto{max-width:40rem;margin:0 auto;padding:80px 24px 64px;text-align:center}
+.manifesto .simbolo{width:44px;margin:0 auto 32px}
+.manifesto blockquote{margin:0;font-family:var(--f-titulo);font-size:clamp(23px,4.2vw,30px);line-height:1.32;font-weight:400;color:var(--verde)}
+.manifesto p{color:var(--suave);font-size:17px;margin:26px auto 0;max-width:34rem}
+
+/* Faixa de pilares */
+.pilares{display:grid;grid-template-columns:repeat(3,1fr);max-width:56rem;margin:0 auto;border-top:1px solid var(--cinza);border-bottom:1px solid var(--cinza)}
+.pilares div{padding:28px 18px;text-align:center;border-left:1px solid var(--cinza)}
+.pilares div:first-child{border-left:0}
+.pilares b{display:block;font-family:var(--f-titulo);font-weight:500;font-size:19px;color:var(--verde);margin-bottom:6px}
+.pilares span{font-size:14px;color:var(--suave)}
+@media (max-width:640px){.pilares{grid-template-columns:1fr}.pilares div{border-left:0;border-top:1px solid var(--cinza)}.pilares div:first-child{border-top:0}}
+
+/* Interesse */
+.interesse{padding:72px 20px 88px}
+.cartao{max-width:34rem;margin:0 auto;background:#fff;border:1px solid var(--cinza);border-radius:20px;padding:36px 28px}
+.selo{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--verde-vivo);font-weight:600;margin:0 0 10px}
+.cartao h2{font-family:var(--f-titulo);font-weight:400;font-size:30px;line-height:1.15;margin:0 0 12px;color:var(--verde)}
+.cartao .intro{color:var(--suave);margin:0 0 28px}
+.campo{margin:0 0 18px}
+.campo label,.campo legend{display:block;font-size:14px;font-weight:600;margin:0 0 6px;padding:0}
+.campo .opc{font-weight:400;color:var(--suave)}
+input[type=text],input[type=email],input[type=tel]{width:100%;font:inherit;font-size:16px;color:var(--tinta);background:var(--off);border:1px solid var(--cinza);border-radius:12px;padding:13px 14px;min-height:50px;outline:none;transition:border-color .15s}
+input:focus{border-color:var(--verde-vivo);background:#fff}
+.arroba{position:relative}.arroba span{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--suave)}
+.arroba input{padding-left:32px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-block;padding:10px 15px;border:1px solid var(--cinza);border-radius:999px;background:var(--off);font-size:15px;cursor:pointer;min-height:44px;line-height:22px;user-select:none}
+.chip input:checked+span{background:var(--verde);border-color:var(--verde);color:var(--off)}
+.chip input:focus-visible+span{outline:2px solid var(--verde-vivo);outline-offset:2px}
+.oculto{display:none}
+.aceite{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--suave);margin:24px 0 22px;cursor:pointer}
+.aceite input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--verde);flex:none}
+.aceite a{color:var(--verde)}
+.erro{color:var(--erro);font-size:13px;margin:6px 0 0}
+.falha{border:1px solid var(--erro);color:var(--erro);border-radius:12px;padding:12px 14px;font-size:14px;margin:0 0 16px}
+.botao{appearance:none;border:0;border-radius:999px;background:var(--verde);color:var(--off);font:inherit;font-weight:600;font-size:17px;padding:16px;min-height:54px;width:100%;cursor:pointer}
+.botao:disabled{opacity:.6;cursor:default}
+.mel{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.obrigado{text-align:center;padding:12px 0}
+.obrigado img{width:46px;margin:0 auto 22px}
+.obrigado h2{margin-bottom:14px}
+.obrigado p{color:var(--suave);margin:0 auto;max-width:26rem}
+
+/* Rodapé */
+footer{background:var(--verde-fundo);color:rgba(250,248,242,.75);text-align:center;padding:48px 24px 56px;font-size:14px}
+footer .logo{width:260px;margin:0 auto 22px;opacity:.95}
+footer a{color:rgba(250,248,242,.9)}
+footer p{margin:6px 0}
+</style>
+</head>
+<body>
+
+<header class="abertura">
+  <img class="logo" src="assets/logo-branco.png" alt="Vitória Country Club" width="560" height="346">
+  <h1>Aqui se joga,<br>vive bem.</h1>
+  <p>Um clube social, esportivo e familiar em Vitória, inspirado no tênis e feito para a convivência entre famílias.</p>
+  <a class="ir" href="#interesse">Registre seu interesse</a>
+</header>
+
+<main>
+  <section class="manifesto">
+    <img class="simbolo" src="assets/simbolo-verde.png" alt="" width="240" height="236">
+    <blockquote>Há lugares que existem para passar o tempo. E há lugares que fazem o tempo valer a pena.</blockquote>
+    <p>Viver bem é o resultado das escolhas que fazemos, das pessoas com quem dividimos os dias e dos espaços que escolhemos chamar de nossos. A vida vai além das quadras: está nos encontros sem hora marcada, nos almoços que se prolongam, nas crianças que crescem criando memórias, nas amizades que atravessam décadas.</p>
+  </section>
+
+  <section class="pilares" aria-label="O clube">
+    <div><b>Segunda casa</b><span>Conforto e convívio entre amigos e famílias</span></div>
+    <div><b>Vida ativa</b><span>O tênis como inspiração, o movimento como hábito</span></div>
+    <div><b>Hospitalidade</b><span>Cuidado com cada detalhe e com cada pessoa</span></div>
+  </section>
+
+  <section class="interesse" id="interesse">
+    <div class="cartao">
+      <div id="bloco-form">
+        <p class="selo">Ingresso por indicação</p>
+        <h2>Registre seu interesse</h2>
+        <p class="intro">O ingresso no Vitória Country Club é por indicação de membros. Deixe seu contato para receber novidades e, quando fizer sentido, conversar com a nossa equipe.</p>
+
+        <form id="form" novalidate>
+          <div id="falha" class="falha oculto" role="alert"></div>
+
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" maxlength="120" required>
+          </div>
+          <div class="campo">
+            <label for="celular">Celular com DDD</label>
+            <input type="tel" id="celular" name="celular" autocomplete="tel" inputmode="tel" placeholder="(27) 99999-9999" maxlength="20" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" inputmode="email" maxlength="120" required>
+          </div>
+          <div class="campo">
+            <label for="instagram">Seu Instagram <span class="opc">(opcional)</span></label>
+            <div class="arroba"><span>@</span><input type="text" id="instagram" name="instagram" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="60"></div>
+          </div>
+          <div class="campo">
+            <label for="conhece">Conhece alguém do clube? Quem? <span class="opc">(opcional)</span></label>
+            <input type="text" id="conhece" name="conhece" maxlength="160">
+          </div>
+
+          <fieldset class="campo">
+            <legend>Quem viria com você <span class="opc">(opcional)</span></legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="familia" value="Só eu"><span>Só eu</span></label>
+              <label class="chip"><input type="radio" name="familia" value="Casal"><span>Casal</span></label>
+              <label class="chip"><input type="radio" name="familia" value="Casal com filhos"><span>Casal com filhos</span></label>
+              <label class="chip"><input type="radio" name="familia" value="Outra composição"><span>Outra composição</span></label>
+            </div>
+          </fieldset>
+          <div class="campo oculto" id="campo-idades">
+            <label for="idades">Idades dos filhos <span class="opc">(opcional)</span></label>
+            <input type="text" id="idades" name="idades" placeholder="ex.: 4 e 7 anos" maxlength="60">
+          </div>
+
+          <fieldset class="campo">
+            <legend>O que mais te atrai <span class="opc">(opcional)</span></legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="atrai" value="Tênis e esportes de raquete"><span>Tênis e esportes de raquete</span></label>
+              <label class="chip"><input type="checkbox" name="atrai" value="Convivência em família"><span>Convivência em família</span></label>
+              <label class="chip"><input type="checkbox" name="atrai" value="Gastronomia"><span>Gastronomia</span></label>
+              <label class="chip"><input type="checkbox" name="atrai" value="Bem-estar e vida ativa"><span>Bem-estar e vida ativa</span></label>
+            </div>
+          </fieldset>
+
+          <div class="mel" aria-hidden="true"><label for="site">Não preencha</label><input type="text" id="site" name="site" tabindex="-1" autocomplete="off"></div>
+
+          <label class="aceite"><input type="checkbox" id="aceite" name="aceite"><span>Concordo com o uso dos meus dados para receber novidades e o contato do clube, conforme o <a href="privacidade.html" target="_blank" rel="noopener">aviso de privacidade</a>.</span></label>
+
+          <button class="botao" type="submit" id="enviar">Enviar</button>
+        </form>
+      </div>
+
+      <div id="bloco-obrigado" class="obrigado oculto" aria-live="polite">
+        <img src="assets/simbolo-verde.png" alt="" width="240" height="236">
+        <h2>Obrigado<span id="primeiro"></span>.</h2>
+        <p>Recebemos seu contato e enviamos uma confirmação para o seu e-mail. Manteremos você informado sobre as novidades do clube.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img class="logo" src="assets/logo-horizontal-branco.png" alt="Vitória Country Club" width="720" height="63">
+  <p>Vitória, Espírito Santo</p>
+  <p><a href="https://www.instagram.com/vitoriacountryclub/" rel="noopener">Instagram</a> · <a href="privacidade.html">Aviso de privacidade</a></p>
+</footer>
+
+<script>
+(function () {
+  // Endereço do App da Web do Google (Apps Script da planilha "Interessados VCC"), terminado em /exec.
+  var ENDERECO = 'COLE_AQUI_O_ENDERECO_EXEC';
+
+  var inicio = Date.now();
+  var pronto = /^https:\/\/script\.google\.com\//.test(ENDERECO);
+  var f = document.getElementById('form');
+  var $ = function (id) { return document.getElementById(id); };
+
+  // Origem: ?o=instagram no link da bio; sem isso, o site de onde a pessoa veio.
+  var q = new URLSearchParams(location.search);
+  var origem = q.get('o') || q.get('utm_source') || '';
+  if (!origem && document.referrer) { try { origem = new URL(document.referrer).hostname; } catch (e) {} }
+  origem = origem || 'direto';
+
+  f.addEventListener('change', function (ev) {
+    if (ev.target.name === 'familia') $('campo-idades').classList.toggle('oculto', ev.target.value !== 'Casal com filhos');
+  });
+
+  function erro(campo, msg) {
+    var el = $(campo), p = document.createElement('p');
+    p.className = 'erro'; p.textContent = msg;
+    (el.closest('.arroba') || el).insertAdjacentElement('afterend', p);
+    el.setAttribute('aria-invalid', 'true');
+  }
+  function limpar() {
+    Array.prototype.forEach.call(f.querySelectorAll('.erro'), function (e) { e.remove(); });
+    Array.prototype.forEach.call(f.querySelectorAll('[aria-invalid]'), function (e) { e.removeAttribute('aria-invalid'); });
+    $('falha').classList.add('oculto');
+  }
+  function falha(msg) { var el = $('falha'); el.textContent = msg; el.classList.remove('oculto'); el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    limpar();
+    if (!pronto) { falha('O formulário estará disponível em breve.'); return; }
+    var nome = $('nome').value.trim().replace(/\s+/g, ' ');
+    var celular = $('celular').value.trim();
+    var digitos = celular.replace(/\D/g, '');
+    var email = $('email').value.trim();
+    var ok = true;
+    if (nome.length < 3) { erro('nome', 'Informe seu nome.'); ok = false; }
+    if (digitos.length < 10 || digitos.length > 13) { erro('celular', 'Informe o celular com DDD.'); ok = false; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { erro('email', 'Confira o e-mail.'); ok = false; }
+    if (!$('aceite').checked) { falha('Para enviar, marque a concordância com o aviso de privacidade.'); ok = false; }
+    if (!ok) { var p = f.querySelector('[aria-invalid]'); if (p) p.focus(); return; }
+
+    var fam = f.querySelector('input[name=familia]:checked');
+    var atrai = Array.prototype.map.call(f.querySelectorAll('input[name=atrai]:checked'), function (c) { return c.value; });
+    var dados = {
+      nome: nome, celular: celular, email: email,
+      instagram: $('instagram').value.trim().replace(/^@+/, ''),
+      conhece: $('conhece').value.trim(),
+      familia: fam ? fam.value : '',
+      idades: $('idades').value.trim(),
+      atrai: atrai.join('; '),
+      origem: origem.slice(0, 60),
+      aceite: true,
+      site: $('site').value,
+      t: Date.now() - inicio
+    };
+
+    var b = $('enviar');
+    b.disabled = true; b.textContent = 'Enviando...';
+    fetch(ENDERECO, { method: 'POST', body: JSON.stringify(dados) })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r || !r.ok) throw new Error((r && r.erro) || 'falha');
+        $('primeiro').textContent = ', ' + nome.split(' ')[0];
+        $('bloco-form').classList.add('oculto');
+        $('bloco-obrigado').classList.remove('oculto');
+        $('interesse').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      })
+      .catch(function (e) {
+        b.disabled = false; b.textContent = 'Enviar';
+        falha(e && e.message === 'limite'
+          ? 'Recebemos muitos envios agora. Tente de novo em alguns minutos.'
+          : 'Não foi possível enviar agora. Confira a conexão e tente de novo.');
+      });
+  });
+})();
+</script>
+</body>
+</html>
