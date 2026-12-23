@@ -199,6 +199,24 @@ footer p{margin:6px 0}
   // Endereço do App da Web do Google (Apps Script da planilha "Interessados VCC"), terminado em /exec.
   var ENDERECO = 'https://script.google.com/macros/s/AKfycbxtgiyExx86BpsLYJl5YPZiqlCaHir5MGpZAbethYyVHpxt1VgEMPWNHnxPXZNSa8E/exec';
 
+  // Botão "Registre seu interesse": rola a página devagar até o formulário, passando pelo conteúdo do meio.
+  var ir = document.querySelector('.abertura .ir');
+  if (ir) ir.addEventListener('click', function (ev) {
+    var alvo = document.getElementById('interesse');
+    if (!alvo) return;
+    ev.preventDefault();
+    var y0 = window.pageYOffset, y1 = alvo.getBoundingClientRect().top + y0, d = y1 - y0;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { window.scrollTo(0, y1); return; }
+    var dur = Math.min(2400, Math.max(1500, Math.abs(d) * 1.1)), t0 = null;
+    function passo(t) {
+      if (t0 === null) t0 = t;
+      var p = Math.min(1, (t - t0) / dur), e = (1 - Math.cos(Math.PI * p)) / 2;
+      window.scrollTo(0, y0 + d * e);
+      if (p < 1) requestAnimationFrame(passo);
+    }
+    requestAnimationFrame(passo);
+  });
+
   var inicio = Date.now();
   var pronto = /^https:\/\/script\.google\.com\//.test(ENDERECO);
   var f = document.getElementById('form');
